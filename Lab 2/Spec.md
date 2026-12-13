@@ -22,8 +22,6 @@
 
 ## 2. Діаграма реляційної схеми
 
-![erDiagram](erDiagram.png)
-
 ```mermaid
 erDiagram
     USERS ||--o{ DEALS : "manages (manager_id)"
@@ -304,7 +302,6 @@ ORDER BY d.id;
 - [`Lab 2/data.sql`](data.sql) — DML-скрипт наповнення бази валідними тестовими даними.
 - [`Lab 2/setup.sql`](setup.sql) — об'єднаний скрипт для швидкого розгортання схеми та заповнення бази даних у клієнті pgAdmin або `psql`.
 - [`Lab 2/Spec.md`](Spec.md) — повний технічний звіт та опис лабораторної роботи.
-- [`Lab 2/erDiagram.png`](erDiagram.png) — діаграма сутностей і зв'язків.
 
 ---
 
